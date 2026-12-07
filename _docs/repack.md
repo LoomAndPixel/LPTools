@@ -18,7 +18,7 @@ There are two downloads. Use whichever you like.
 
 **Portable zip:** unzip `Repack-0.9.3-portable.zip` anywhere you like, for example into `C:\Tools`. It makes one folder called `Repack`: start `Repack.exe` inside it. Nothing is installed. To update, unzip the new download over the old folder. To remove Repack, delete the folder.
 
-Both keep your presets and settings in `Documents\LP_Tools\Data\Repack`, so updating or removing Repack never touches them. Your license also stays on the computer when you remove Repack, so installing it again doesn't use another seat.
+Both keep your presets and settings in `Documents\LPTools\Data\Repack`, so updating or removing Repack never touches them. Your license also stays on the computer when you remove Repack, so installing it again doesn't use another seat.
 
 **If Windows says "Windows protected your PC":** this beta is not code signed yet, so SmartScreen may show this box the first time. Click **More info**, then **Run anyway**. You can also right click the zip, choose Properties, tick **Unblock**, and unzip afterwards. Repack never uploads your files. It goes online only to check your license key (when you enter it, then about once a month, sending just the key) and, optionally, once a day to look for a newer version. **Help > Check for updates automatically** turns off the second one.
 
@@ -26,7 +26,7 @@ Both keep your presets and settings in `Documents\LP_Tools\Data\Repack`, so upda
 
 Without a license key Repack runs as a demo: you can load textures, use the graph, the 3D view and the checks, but **Export** and the watch folder are locked (the bundled sample can still export). A strip at the top shows **Unlicensed**; click it, or use **Help > Enter license key...**, and paste the key from your Gumroad receipt email, then press **Activate**. An Individual license works on 3 computers and a Studio license on 10. Reinstalling on the same computer doesn't use another one. **Help > About Repack** shows who it is licensed to. Repack checks the key again about once a month in the background. If you are offline it keeps working, and it only goes back to demo mode if Gumroad says the key was refunded or is not valid. For a new computer, or to reset your count, email support@lptools.store.
 
-**Where the license is kept:** on your computer, in `%LOCALAPPDATA%\LP_Tools\Repack`. Removing or reinstalling Repack leaves it there on purpose, so a reinstall doesn't use another of your computers. Deleting that folder doesn't free the computer on our side: email support@lptools.store and we'll free it. The key is only checked with Gumroad when you activate and about once a month, and only the key is sent.
+**Where the license is kept:** on your computer, in `%LOCALAPPDATA%\LPTools\Repack`. Removing or reinstalling Repack leaves it there on purpose, so a reinstall doesn't use another of your computers. Deleting that folder doesn't free the computer on our side: email support@lptools.store and we'll free it. The key is only checked with Gumroad when you activate and about once a month, and only the key is sent.
 
 ## Getting started
 
@@ -184,6 +184,6 @@ Window size, panes and options are remembered. **Help > About Repack** shows the
 
 **A DDS normal map looks red and green in a viewer.** That is expected: BC5 stores only two channels, and Unreal and Unity rebuild the blue one when they load it.
 
-**Where are my presets?** In `Documents\LP_Tools\Data\Repack`. Removing Repack doesn't touch them.
+**Where are my presets?** In `Documents\LPTools\Data\Repack`. Removing Repack doesn't touch them.
 
 Questions or a problem? Write to me at support@lptools.store.

@@ -74,7 +74,7 @@ Pick one of the two ways.
 
 **Drag and drop.** The download comes with `fSpyImporter_drag_and_drop_install.py`. Unzip it and drag that file into a 3ds Max viewport, or choose **Scripting > Run Script** and pick it. The importer opens, and an **LP Tools** menu appears in the main menu bar with fSpy Importer in it. It installs for every 3ds Max 2025 or newer that you have, so it is there each time 3ds Max starts. The importer is also listed as a macro in **Customize > Customize User Interface** (category LP Tools), so you can put it on a toolbar, a quad menu or a hotkey. To remove it, choose **LP Tools > fSpy Importer > Uninstall fSpy Importer**.
 
-It goes into `Documents\LP_Tools\3dsMax\Tools\fSpyImporter`, plus one small startup script in each 3ds Max user folder (`scripts\startup\lp_tools_startup.ms`). Installing again updates it.
+It goes into `Documents\LPTools\3dsMax\Tools\fSpyImporter`, plus one small startup script in each 3ds Max user folder (`scripts\startup\lp_tools_startup.ms`). Installing again updates it.
 
 **By hand.** Copy `lp_fspy_importer_3dsmax.py` and `fspy_icon_128.png` (from `fSpyImporter\python\py` in the download) into one folder. Choose **Scripting > Run Script** and pick `lp_fspy_importer_3dsmax.py`, or run this in the Listener (Python tab) with that folder on `sys.path`:
 

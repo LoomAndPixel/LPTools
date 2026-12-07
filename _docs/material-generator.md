@@ -59,7 +59,7 @@ Select materials, or convert the whole scene, between Arnold, any Redshift mater
 
 ## The config file
 
-On first launch the tool writes `lp_material_generator_config.txt` to `Documents\maya\modules\LP_Tools\Data\MaterialGenerator`. Edit it to change the texture keywords, the attributes they connect to, and the renderer options. The comments inside the file explain the format.
+On first launch the tool writes `lp_material_generator_config.txt` to `Documents\LPTools\Data\MaterialGenerator`. Edit it to change the texture keywords, the attributes they connect to, and the renderer options. The comments inside the file explain the format.
 
 ## V-Ray
 
