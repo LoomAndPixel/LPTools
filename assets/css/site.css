@@ -40,7 +40,7 @@ h2{margin-top:32px}
 .note{background:var(--card);border-left:4px solid var(--accent);padding:10px 14px}
 footer{margin-top:64px;padding:28px 0 32px;color:var(--muted);font-size:.9rem;background:var(--card);border-top:3px solid transparent;border-image:linear-gradient(90deg,#e5534b 0 33.33%,#57c36a 33.33% 66.66%,#409ad9 66.66% 100%) 1}
 .fig{margin:20px 0;max-width:100%}
-.fig img{max-width:100%;height:auto;border-radius:10px;border:1px solid var(--line);display:block}
+.fig img,.fig video{max-width:100%;height:auto;border-radius:10px;border:1px solid var(--line);display:block}
 .fig figcaption{color:var(--muted);font-size:.9rem;margin-top:6px}
 .fig-right{float:right;width:46%;margin:4px 0 16px 24px}
 .fig-left{float:left;width:46%;margin:4px 24px 16px 0}

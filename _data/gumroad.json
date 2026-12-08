@@ -174,5 +174,22 @@
    "camera tools",
    "camera bake"
   ]
+ },
+ "AEExportForMaya": {
+  "name": "Free Maya to After Effects Camera Export | AE Export",
+  "custom_permalink": "AEExportForMaya",
+  "short_url": "https://lptools.gumroad.com/l/AEExportForMaya",
+  "tags": [
+   "maya",
+   "after effects",
+   "camera export",
+   "maya script",
+   "compositing",
+   "motion graphics",
+   "camera tracking",
+   "free maya script",
+   "python script",
+   "workflow"
+  ]
  }
 }
