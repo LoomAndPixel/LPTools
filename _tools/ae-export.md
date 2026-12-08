@@ -4,9 +4,9 @@ slug: ae-export
 dcc: maya
 gumroad: AEExportForMaya
 name: AE Export for Maya
-maya_versions: "2025, 2026, 2027"
-maya_tested: "2025, 2027"
-compat_note: "Windows only. The .jsx runs in After Effects (tested in 2026) with nothing installed."
+maya_versions: "2024, 2025, 2026, 2027"
+maya_tested: "2024, 2025, 2027"
+compat_note: "Windows only. Nothing to install in After Effects: the .jsx runs in stock After Effects (tested in 2026)."
 os: Windows
 title: Free Maya to After Effects Camera Export, AE Export
 description: Export a Maya camera and locators to After Effects for free. One .jsx builds a matching 3D camera
@@ -24,8 +24,8 @@ faq:
     Effects with File > Scripts > Run Script File. You get a comp with a matching 3D camera and one 3D null per
     locator, keyed on every frame.
 - q: Do I need to install anything in After Effects?
-  a: No. The .jsx holds all the data and runs in any recent After Effects, so you can send the file to a
-    compositor on its own.
+  a: No. You only install AE Export in Maya. The .jsx works with stock After Effects, no plug-in or script
+    install, and holds all the data, so you can send the file to a compositor on its own.
 - q: Does it work with rigs, constraints and parented controls?
   a: Yes. Everything is baked in world space on every frame, so controls come through exactly where the viewport
     shows them, whatever drives them.
@@ -64,4 +64,4 @@ After Effects cameras have no film offset, lens squeeze, pre or post scale, film
 
 ## Requirements
 
-For Maya 2025, 2026 and 2027 on Windows, tested in 2025 and 2027. The .jsx runs in After Effects with nothing installed, tested in After Effects 2026. Free for personal and commercial work, including client projects.
+For Maya 2024, 2025, 2026 and 2027 on Windows, tested in 2024, 2025 and 2027. You only install it in Maya: the .jsx runs in stock After Effects with no plug-in or script to install, tested in After Effects 2026. Free for personal and commercial work, including client projects.

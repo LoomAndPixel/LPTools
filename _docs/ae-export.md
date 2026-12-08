@@ -8,7 +8,9 @@ tool: ae-export
 
 ## Requirements
 
-Maya 2025, 2026 or 2027 on Windows. Tested in Maya 2025 and 2027. Maya 2026 runs the same Python as 2025. The exported .jsx runs in After Effects with nothing installed (tested in After Effects 2026).
+Maya 2024, 2025, 2026 or 2027 on Windows. Tested in Maya 2024, 2025 and 2027. Maya 2026 runs the same Python as 2025.
+
+Nothing to install in After Effects: you only install AE Export in Maya. The exported .jsx works with stock After Effects, no plug-in or script install (tested in After Effects 2026).
 
 ## Install
 
@@ -19,13 +21,13 @@ Pick one of the two ways.
 1. Unzip the whole download.
 2. Start Maya and drag `AEExport_drag_and_drop_install.py` into a viewport.
 
-The AE Export window opens, its **AE** button goes on the LP Tools shelf, and it gets an entry in the LP Tools menu under Import / Export. One install covers Maya 2025, 2026 and 2027.
+The AE Export window opens, its **AE** button goes on the LP Tools shelf, and it gets an entry in the LP Tools menu under Import / Export. One install covers Maya 2024, 2025, 2026 and 2027.
 
 To remove it, click the option box next to LP Tools > Import / Export > AE Export and choose Uninstall.
 
 **B. By hand, with two lines of Python**
 
-1. Copy the whole `lp_ae_export` folder from `AEExport\python\py311` (Maya 2025 or 2026) or `AEExport\python\py313` (Maya 2027) into your Maya scripts folder, `Documents\maya\scripts`.
+1. Copy the whole `lp_ae_export` folder from `AEExport\python\py310` (Maya 2024), `AEExport\python\py311` (Maya 2025 or 2026) or `AEExport\python\py313` (Maya 2027) into your Maya scripts folder, `Documents\maya\scripts`.
 2. Restart Maya, then run these lines in the Script Editor (Python tab):
 
 ```python
