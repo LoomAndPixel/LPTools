@@ -44,7 +44,7 @@ AE Export bakes your shot camera and any locators, controls or objects into one 
 
 {% include figure.html slug="ae-export" name="ui" alt="The AE Export window in Maya with a camera and three locators picked" caption="The AE Export window." side="right" %}
 
-Select the camera and the controls you want to track, click Use Selection, check the frame range and where to save, and click Export.
+Select the camera and the controls you want to track, check the frame range and where to save, and click Export. The window shows what will go out as you select.
 
 Everything is baked in world space, one scene evaluation per frame, so parents, constraints and rigs come through exactly as you see them. The camera matches Maya's render view, including the film back, film fit, camera scale and an animated focal length. I tested it to a fraction of a pixel against Maya on every film fit. The comp takes your render resolution, frame rate and frame numbers.
 

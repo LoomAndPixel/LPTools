@@ -45,9 +45,9 @@ Drag `AEExport_drag_and_drop_install.py` from the new download into Maya. It rep
 
 {% include figure.html slug="ae-export" name="ui" alt="The AE Export window in Maya" caption="The AE Export window." %}
 
-1. Select the camera and the controls you want to track, in any order, and click **Use Selection**. The window shows the camera and the nulls it will make.
+1. Select the camera and the controls you want to track, in any order. The window shows the camera and the nulls it will make, and follows the selection as it changes.
 2. Check the frame range. It starts as the playback range; **Playback Range** sets it back.
-3. Check **Save to** and click **Export**.
+3. Check **Save to** and click **Export**. Export writes what is selected when you click it.
 
 - **Save to** starts next to your scene, as `<scene>_ae.jsx`. In a Prism project it starts in the shot's or asset's Export folder, as the next version of an AEExport product. An unsaved scene goes to `Documents\LPTools\Data\AEExport`. **Browse** picks any other place, and a missing folder is made for you.
 - **Pixels per scene unit** sets how big the scene is in After Effects (10 by default). The camera's view is the same at any value. Maya's origin lands at the center of the comp.
