@@ -43,7 +43,7 @@ So I treated it as a feature list and nothing more. I wrote the new tool from sc
 
 Select vertices and you see every influence on them, with the weights. From there:
 
-{% include figure.html slug="skin-weights" name="select" alt="Skin Weights window in Maya next to a mannequin arm with selected vertices and a red weight overlay" caption="Select vertices to see each influence and its weight in a list, with the weights drawn as color on the mesh." %}
+{% include figure.html slug="skin-weights" name="ui" alt="Skin Weights panel in Maya listing the upper arm and forearm joints of a character with their weights" caption="Select vertices to see each influence and its weight in a list." %}
 
 - **Set, add or scale** weights for the selected influence, with locks so a joint you have finished never changes.
 - **Drag a live slider** and watch the mesh deform as you move it.
@@ -52,7 +52,7 @@ Select vertices and you see every influence on them, with the weights. From ther
 - **Bind** a mesh without leaving the panel, using closest joint in the hierarchy, closest distance or heat map.
 - **Save and load** weights as files.
 
-{% include figure.html slug="skin-weights" name="slider" alt="Skin Weights window with the live slider being dragged while the elbow of the mannequin deforms" caption="The live slider. The mesh updates while you drag, and one undo step lands when you let go." %}
+{% include figure.html slug="skin-weights" name="before-after" alt="A bent elbow with a hard weight edge, then the same elbow with a smooth color ramp after one click of Smooth" caption="A hard elbow, then one click of Smooth." %}
 
 ## Things that were harder than they look
 
@@ -60,13 +60,13 @@ Select vertices and you see every influence on them, with the weights. From ther
 
 Weights are easy to read as numbers and hard to judge as numbers. The panel has a **flex** control that bends the selected joint so you can test a weight and then put the joint back. A bad weight shows up in a second instead of after you go back and forth between a pose and the weight editor.
 
-{% include figure.html slug="skin-weights" name="flex" alt="The mannequin forearm bent at the elbow with the red weight overlay following the bend" caption="Flexing a joint to check the bend without touching the animation." %}
+{% include figure.html slug="skin-weights" name="flex" alt="A character's forearm bent at the elbow with the weight colors following the bend" caption="Flexing a joint to check the bend without touching the animation." %}
 
 ### Weight colors
 
 I did not want to add color sets or any other data to your mesh just to show weights. Skin Weights draws its colors as a **display-only overlay** that is never saved into the scene. It shows one influence as a ramp, or every influence in its own hue, and follows every edit and pose.
 
-{% include figure.html slug="skin-weights" name="colors" alt="Mannequin with each joint's skin weights drawn in a different color across the body" caption="All influences at once, each with its own hue. The overlay updates as the weights and the pose change." %}
+{% include figure.html slug="skin-weights" name="all" alt="A character with both arms raised and each joint's skin weights drawn in a different color" caption="All influences at once, each with its own hue. The overlay updates as the weights and the pose change." %}
 
 Getting that overlay to appear in the viewport and stay out of saved files, without marking your scene as changed, took more work than most of the editing features.
 
@@ -82,7 +82,7 @@ Every operation has to obey the same rules, or the numbers drift:
 
 Mirroring weights sounds simple until the left and right joints are not named in a perfect pattern. It works in bind pose and pairs joints by name first, then by mirrored position as a fallback. It also warns you when vertices have no match.
 
-{% include figure.html slug="skin-weights" name="mirror" alt="Mannequin with both arms raised and matching weight colors after mirroring from one arm to the other" caption="Fix one arm, mirror it to the other." %}
+{% include figure.html slug="skin-weights" name="hand" alt="A raised hand with each finger joint's weights drawn in its own color" caption="Each finger joint in its own color, so a weight that bleeds into the next finger shows right away." %}
 
 ### Undo
 

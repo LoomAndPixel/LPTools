@@ -171,25 +171,9 @@
   900,
   650
  ],
- "skin-weights-select.webp": [
-  1200,
-  675
- ],
  "skin-weights-flex.webp": [
-  1000,
-  530
- ],
- "skin-weights-slider.webp": [
-  1200,
-  675
- ],
- "skin-weights-mirror.webp": [
-  1200,
-  675
- ],
- "skin-weights-colors.webp": [
-  1200,
-  675
+  741,
+  557
  ],
  "fspy-importer-3dsmax-ui.webp": [
   560,
@@ -268,19 +252,23 @@
   270
  ],
  "skin-weights-all.webp": [
-  1000,
-  530
+  485,
+  704
  ],
  "skin-weights-before-after.webp": [
-  1000,
-  1068
+  1280,
+  636
  ],
  "skin-weights-ui.webp": [
-  340,
+  466,
   720
  ],
  "skin-weights-ui-desc.webp": [
   730,
   720
+ ],
+ "skin-weights-hand.webp": [
+  564,
+  706
  ]
 }
