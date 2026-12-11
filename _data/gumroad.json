@@ -1,4 +1,21 @@
 {
+ "SkinWeightsForMaya": {
+  "name": "Free Maya Skin Weight Editor | Skin Weights",
+  "custom_permalink": "SkinWeightsForMaya",
+  "short_url": "https://lptools.gumroad.com/l/SkinWeightsForMaya",
+  "tags": [
+   "maya",
+   "rigging",
+   "skinning",
+   "maya script",
+   "maya plugin",
+   "character rigging",
+   "weight painting",
+   "skin weights",
+   "3ds max skinning",
+   "free maya tool"
+  ]
+ },
  "AEExportForMaya": {
   "name": "Free Maya to After Effects Camera Export | AE Export",
   "custom_permalink": "AEExportForMaya",
