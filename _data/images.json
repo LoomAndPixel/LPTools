@@ -176,8 +176,8 @@
   675
  ],
  "skin-weights-flex.webp": [
-  1200,
-  675
+  1000,
+  530
  ],
  "skin-weights-slider.webp": [
   1200,
@@ -266,5 +266,21 @@
  "ae-export-ui-desc.webp": [
   730,
   270
+ ],
+ "skin-weights-all.webp": [
+  1000,
+  530
+ ],
+ "skin-weights-before-after.webp": [
+  1000,
+  1068
+ ],
+ "skin-weights-ui.webp": [
+  340,
+  720
+ ],
+ "skin-weights-ui-desc.webp": [
+  730,
+  720
  ]
 }

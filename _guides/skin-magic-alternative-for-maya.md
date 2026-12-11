@@ -1,24 +1,24 @@
 ---
 layout: guide
-title: Skin Magic Not Working in Maya 2025? Building a Replacement
-seo_title: Skin Magic Alternative for Maya 2025 and 2027
+title: Skin Magic Not Working in Maya 2025? A Free Replacement
+seo_title: Free Skin Magic Alternative for Maya 2024 to 2027
 crumb: Skin Magic not working in Maya
-description: "Skin Magic stops with \"No module named 'pymel'\" in Maya 2025 and newer. Why, and how I am rebuilding a skin weights tool from scratch."
+description: "Skin Magic stops with \"No module named 'pymel'\" in Maya 2025 and newer. Why, and the free skin weights tool I rebuilt from scratch for Maya 2024 to 2027."
 date: 2026-10-15
 faq:
 - q: Why does Skin Magic not work in new versions of Maya?
   a: "Its last release was tested up to Maya 2023. In Maya 2025 and 2027 it stops on its first lines with \"ModuleNotFoundError: No module named 'pymel'\", because it is built on PyMEL, which newer versions of Maya no longer install by default."
 - q: Is there a Skin Magic alternative for Maya 2025 and 2027?
-  a: "I am building one. It is a new tool written from scratch for Python 3, not a patched copy of the old one, and it is not released yet."
+  a: "Yes. Skin Weights for Maya is free, written from scratch for Maya 2024, 2025, 2026 and 2027. It is not a patched copy of the old tool and shares no code with it."
 - q: Is Skin Weights for Maya available?
-  a: "Not yet. It is in development and not listed, and its name is provisional. This page follows its progress."
+  a: "Yes, for free, for personal and commercial work. Get it from the Skin Weights tool page on this site."
 ---
 
 If you rig characters in Maya, you probably know **Skin Magic**. It made editing skin weights quick: select some vertices, see every influence, change the numbers, move on. Then newer versions of Maya came out, and it stopped opening.
 
 Skin Magic itself was based on the skinning tools in **3ds Max**, which use a similar approach: a list of influences for the selected vertices, with numbers you set directly. That workflow is a big part of why Max riggers like it, and why I wanted it back in Maya.
 
-I started to remake it. It is **not released yet**. This page is a look at what I learned, with frames from my development demo.
+So I remade it. **[Skin Weights for Maya](/tools/skin-weights/) is out now, and free.** This page is a look at what I learned building it.
 
 ## The error you'll see
 
@@ -90,10 +90,8 @@ A live slider writes weights many times a second, and you do not want fifty undo
 
 ## Where it stands
 
-- Version 1.0.0 works in Maya 2025 and 2027, with automated tests passing in both.
-- It is not released, there is no date, and nothing is listed yet. The name is provisional too.
-- Next up are copying weights between different meshes by closest point and a quick way to select vertices that failed to mirror.
-- I still want to try it on a real production rig. A mannequin is a good test but not the same as a full character.
+- Skin Weights 1.1.0 is out, free, for Maya 2024, 2025, 2026 and 2027 on Windows. I tested it in 2024, 2025 and 2027, with automated tests and by driving every button in a real Maya.
+- Since the first version it gained copying weights between meshes by closest point, Select Unmatched after a mirror, growing or shrinking a joint's range, editing several meshes at once, and editing inside Skin Tools (ngSkinTools 2) layers.
 - I deliberately skipped a paint tool and kept this about numbers, selection and speed.
 
-I will update this page as it moves.
+[Get Skin Weights for Maya](/tools/skin-weights/), or read the [documentation](/docs/skin-weights/).
